@@ -6,38 +6,50 @@
 <title>Asteroidul B 612: arhiva postărilor</title>
 <meta name="description" content="Arhiva postărilor librăriei Asteroidul B 612 de pe Instagram și Facebook, {{FIRST}}-{{LAST}}.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#faf6ee;--card:#fffdf8;--ink:#23262e;--mute:#6b6f78;--line:#e8e0cf;--acc:#2f4a8a;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--bg:#15171c;--card:#1d2027;--ink:#ebe8e1;--mute:#a2a6ae;--line:#2d313a;--acc:#9db4ec;color-scheme:dark}}
+:root{--bg:#FAF7F4;--card:#ffffff;--cream:#F5F0EB;--ink:#2D2040;--mute:#6e6380;--line:#e9e1ea;--mov:#4c3890;--mov2:#8f28b8;--mag:#E4007C;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#1a1428;--card:#231b36;--cream:#2b2241;--ink:#f3eef7;--mute:#b4a8c6;--line:#3a2e55;--mov:#b9a6ee;--mov2:#d08ae8;--mag:#ff5aa8;color-scheme:dark}}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
-a{color:var(--acc)}
-header.top{max-width:720px;margin:0 auto;padding:48px 16px 8px}
-h1{font-family:Lora,Georgia,serif;font-weight:600;font-size:2.4rem;line-height:1.15;margin:0 0 10px}
-.sub{color:var(--mute);margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Source Sans 3",system-ui,sans-serif}
+a{color:var(--mov2)}
+header.top{max-width:860px;margin:0 auto;padding:56px 20px 18px}
+.kicker{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mag);margin:0 0 10px}
+h1{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:2.6rem;line-height:1.1;margin:0 0 12px;color:var(--mov)}
+.sub{color:var(--mute);margin:0;max-width:40em}
 nav{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line)}
-nav div{max-width:720px;margin:0 auto;padding:10px 16px;display:flex;gap:6px;overflow-x:auto}
-nav a{flex:0 0 auto;text-decoration:none;padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:600;font-size:.95rem}
-main{max-width:720px;margin:0 auto;padding:0 16px 80px}
-.year h2{font-family:Lora,Georgia,serif;font-size:2rem;margin:48px 0 8px}
-.year h2 span{font-family:"Source Sans 3",sans-serif;font-size:1rem;font-weight:400;color:var(--mute);margin-left:8px}
-article{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:18px 0;overflow:hidden}
-.meta{display:flex;flex-wrap:wrap;gap:4px 12px;padding:12px 16px;color:var(--mute);font-size:.9rem}
-.meta a{color:var(--ink);font-weight:600;text-decoration:none}
-.meta .n{margin-left:auto}
-.gal img{display:block;width:100%;height:auto;background:var(--line)}
-.gal.many{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:4px}
-.gal.many img{flex:0 0 88%;width:88%;max-height:80vh;object-fit:cover;scroll-snap-align:start}
-.txt{padding:4px 16px 8px;overflow-wrap:anywhere}
-.txt p{margin:10px 0}
-footer{max-width:720px;margin:0 auto;padding:24px 16px 48px;color:var(--mute);font-size:.9rem;border-top:1px solid var(--line)}
-@media (max-width:520px){h1{font-size:1.9rem}body{font-size:16px}}
+nav div{max-width:860px;margin:0 auto;padding:10px 20px;display:flex;gap:6px;overflow-x:auto}
+nav a{flex:0 0 auto;text-decoration:none;padding:3px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--mov);font:500 .85rem "IBM Plex Mono",ui-monospace,monospace}
+nav a:hover{border-color:var(--mag);color:var(--mag)}
+main{max-width:860px;margin:0 auto;padding:0 20px 80px}
+.year h2{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:2rem;color:var(--mov);margin:52px 0 6px;padding-bottom:6px;border-bottom:3px solid var(--mag);display:flex;align-items:baseline;gap:10px}
+.year h2 span{font:400 .85rem "IBM Plex Mono",ui-monospace,monospace;color:var(--mute)}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:14px 0;padding:14px;display:grid;grid-template-columns:240px 1fr;grid-template-areas:"gal meta" "gal txt";column-gap:18px;align-items:start}
+article.nogal{grid-template-columns:1fr;grid-template-areas:"meta" "txt"}
+.meta{grid-area:meta;display:flex;flex-wrap:wrap;gap:4px 12px;color:var(--mute);font:400 .78rem "IBM Plex Mono",ui-monospace,monospace}
+.meta a{color:var(--mov);font-weight:500;text-decoration:none}
+.meta .n{color:var(--mag)}
+.gal{grid-area:gal;border-radius:10px;overflow:hidden;background:var(--cream)}
+.gal img{display:block;width:100%;height:240px;object-fit:cover;cursor:zoom-in}
+.gal.many{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:3px}
+.gal.many img{flex:0 0 100%;scroll-snap-align:start}
+.txt{grid-area:txt;overflow-wrap:anywhere;font-size:.97rem}
+.txt p{margin:6px 0}
+#zoom{position:fixed;inset:0;background:rgba(20,14,32,.92);display:none;align-items:center;justify-content:center;z-index:9;cursor:zoom-out;padding:20px}
+#zoom img{max-width:100%;max-height:100%;border-radius:8px}
+footer{max-width:860px;margin:0 auto;padding:24px 20px 48px;color:var(--mute);font:400 .8rem "IBM Plex Mono",ui-monospace,monospace;border-top:1px solid var(--line)}
+@media (max-width:640px){
+ h1{font-size:2rem}
+ article{grid-template-columns:1fr;grid-template-areas:"meta" "gal" "txt";padding:12px}
+ .gal{margin:8px 0 4px}
+ .gal img{height:auto;max-height:60vh;aspect-ratio:auto}
+}
 </style>
 </head>
 <body>
 <header class="top">
+<p class="kicker">Librăria pentru copii · București</p>
 <h1>Asteroidul B 612</h1>
 <p class="sub">Arhiva postărilor de pe Instagram și Facebook, {{FIRST}}-{{LAST}}: {{N}} de postări, de la prima la ultima.</p>
 </header>
@@ -46,5 +58,7 @@ footer{max-width:720px;margin:0 auto;padding:24px 16px 48px;color:var(--mute);fo
 {{POSTS}}
 </main>
 <footer>Arhivă păstrată de Ana Sipciu. Textele și pozele sunt cele publicate atunci, neschimbate.</footer>
+<div id="zoom"><img alt=""></div>
+<script>(function(){var z=document.getElementById("zoom"),zi=z.querySelector("img");document.addEventListener("click",function(e){var t=e.target;if(t.matches(".gal img")){zi.src=t.src;z.style.display="flex"}else if(z.contains(t)){z.style.display="none";zi.src=""}});document.addEventListener("keydown",function(e){if(e.key==="Escape"){z.style.display="none"}})})();</script>
 </body>
 </html>

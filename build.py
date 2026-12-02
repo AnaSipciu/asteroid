@@ -39,9 +39,10 @@ for p in P:
         figs.append(f'<img src="img/{f}"{a} loading="lazy" decoding="async" alt="">')
     many=' many' if len(figs)>1 else ''
     gal=f'<div class="gal{many}">{"".join(figs)}</div>' if figs else ''
-    cnt=f'<span class="n">{len(figs)} poze, glisează</span>' if len(figs)>1 else ''
+    cnt=f'<span class="n">{len(figs)} poze →</span>' if len(figs)>1 else ''
     pl=' · '.join(x for x,b in (('Instagram',p['ig']),('Facebook',p['fb'])) if b)
-    out.append(f'<article id="p{p["n"]}"><div class="meta"><a href="#p{p["n"]}">{fmt_date(p["date"])}</a><span>{pl}</span>{cnt}</div>{gal}<div class="txt">{text_html(p["text"])}</div></article>')
+    cls='' if figs else ' class="nogal"'
+    out.append(f'<article id="p{p["n"]}"{cls}><div class="meta"><a href="#p{p["n"]}">{fmt_date(p["date"])}</a><span>{pl}</span>{cnt}</div>{gal}<div class="txt">{text_html(p["text"])}</div></article>')
 out.append('</section>')
 json.dump(cache,open('.dims.json','w'))
 nav=''.join(f'<a href="#y{y}">{y}</a>' for y in years)
